@@ -13,5 +13,6 @@
     "optional": "cpp",
     "xhash": "cpp",
     "vector": "cpp"
-  }
+},
+"git.ignoreLimitWarning": true
 }
